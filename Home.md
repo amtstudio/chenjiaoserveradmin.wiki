@@ -3,7 +3,7 @@
 StellarAI is a lightweight, from-scratch causal language model designed for CPU-friendly training and inference. This official Wiki serves as the complete documentation hub for model architecture, usage guidelines, training workflows, repository structure, and frequently asked questions.
 
 ## Repository Links
-- GitHub Main Repository: https://github.com/AMT-Studio/StellarAI
+- GitHub Main Repository: https://github.com/amtstudio/StellarAI
 - HuggingFace Model Repository: https://huggingface.co/AMT-Studio/StellarAI-beta-0.05b
 
 ## Core Features
